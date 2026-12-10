@@ -1,7 +1,7 @@
 <h2>Hi there, I'm Chengzhi 👋</h2>
 
 <p>
-  👨‍🎓 PhD Researcher @ <a href="https://www.tum.de/en/">Technische Universität München</a>
+  👨‍🎓 PhD Researcher @ <a href="https://www.tum.de/en/">Technical University of Munich</a>
   <br>
   🏥 Chair of AI for Healthcare and Medicine, working with <a href="https://kiinformatik.mri.tum.de/en/chair-artificial-intelligence-healthcare-and-medicine">Prof. Daniel Rueckert</a>
   <br>
